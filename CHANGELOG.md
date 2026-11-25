@@ -4,6 +4,12 @@ Notable changes to Statly, newest first. The web app updates continuously; the C
 
 ## Web app
 
+### November 2026
+
+- **Launch offer** (25 Nov). 50% off the first month of any monthly plan started by 31 December 2026, taken off at checkout with nothing to type. Yearly plans are not included.
+- **API and MCP on Starter** (25 Nov). The read-only API and the MCP server for Claude, ChatGPT and Cursor now come with Starter, as well as Scale, Agency and Enterprise.
+- **Creator plan** (11 Nov). €19 a month or €190 a year: 500 videos for one person, no team seats.
+
 ### October 2026
 
 - **Free preview emails** (20 Oct). Up to four short emails during and after the free preview, each with your own numbers: your best video, what grew overnight, a last-day reminder and a final note. They stop once you choose a plan, with an unsubscribe link in each.

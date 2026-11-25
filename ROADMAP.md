@@ -17,7 +17,7 @@ Last updated: 8 October 2026.
 - Workspaces with viewer, editor and admin roles
 - Alerts in Slack, Discord and Telegram
 - CSV export
-- Statly API and Statly MCP for Claude, ChatGPT and Cursor (Scale and above)
+- Statly API and Statly MCP for Claude, ChatGPT and Cursor (Starter and above)
 - Extra videos for Scale and Agency (+1,000 or +2,000 a month)
 - Free preview: 500 videos, no account limit, 3 days, no card
 

@@ -15,7 +15,7 @@ Full, up-to-date write-ups live on the Statly website: [all comparisons](https:/
 | Price | From €39 a month (Starter, 2,000 videos, 5 seats); free preview with no card |
 | Data refresh | Every 24 hours, at the hour you choose |
 | Per-video outlier score | Yes, on every tracked video |
-| Team, alerts, API and MCP | Workspaces with roles; Slack, Discord and Telegram alerts; API and MCP on Scale and above |
+| Team, alerts, API and MCP | Workspaces with roles; Slack, Discord and Telegram alerts; API and MCP on Starter and above |
 
 ## Head to head
 

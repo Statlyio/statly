@@ -37,9 +37,9 @@ Statly is made for **content creators, social media managers, marketing teams, a
 | **Core metric** | Outlier score = a video's views ÷ its account's median views (2× or more is worth studying) |
 | **Login to social networks needed** | No. Public accounts only, including competitors you don't own |
 | **Free preview** | No card: 500 videos, no account limit, tracked daily for 3 days, then pick a plan |
-| **Paid plans** | Starter €39, Scale €89, Agency €179 a month, or custom (Enterprise) |
+| **Paid plans** | Creator €19, Starter €39, Scale €89, Agency €179 a month, or custom (Enterprise). Launch offer: 50% off the first month of a monthly plan until 31 December 2026 |
 | **Team access** | Workspaces with viewer, editor and admin roles |
-| **API and MCP** | Read-only REST API and an MCP server for Claude, ChatGPT and Cursor (Scale and above) |
+| **API and MCP** | Read-only REST API and an MCP server for Claude, ChatGPT and Cursor (Starter and above) |
 | **Made by** | Miltiadis Themelis, Greece |
 | **Website** | [trystatly.com](https://trystatly.com) |
 | **Support** | [info@trystatly.com](mailto:info@trystatly.com) · [Telegram community](https://t.me/+vN3txumYQVlkZTFk) |
@@ -78,11 +78,13 @@ The web app at [app.trystatly.com](https://app.trystatly.com) is Statly's main p
 | Plan | Monthly | Yearly | Videos tracked at once | Seats | API and MCP |
 |---|---|---|---|---|---|
 | **Free preview** | Free for 3 days, no card | | 500 | No | No |
-| **Starter** | €39/month | €390/year | 2,000 | 5 | No |
+| **Creator** | €19/month | €190/year | 500 | Just you | No |
+| **Starter** | €39/month | €390/year | 2,000 | 5 | Yes |
 | **Scale** | €89/month | €890/year | 5,000 | 10 | Yes |
 | **Agency** | €179/month | €1,790/year | 10,000 | Unlimited | Yes |
 | **Enterprise** | Custom | Custom | Custom | Unlimited | Yes |
 
+- **Launch offer:** 50% off the first month of any monthly plan started by 31 December 2026, taken off at checkout (no code). Yearly plans are not included.
 - "Videos tracked at once" means every video inside your scan window, across all the accounts you track.
 - Scale and Agency can add **extra videos**: +1,000 videos for €20 a month, up to +2,000 (monthly billing).
 - The free preview needs no card. After 3 days daily scans stop and everything found stays in your account; choosing a plan starts them again. Paid plans are charged when you subscribe.
