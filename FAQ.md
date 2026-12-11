@@ -80,6 +80,14 @@ Yes. Statly can post alerts in Slack, Discord or Telegram when a video takes off
 
 Yes. Save videos to your Library and download them for reference. On X, you can save a post's pictures and text.
 
+### Can Statly transcribe videos?
+
+Yes. Press Transcribe on any Instagram or TikTok video you track, in the Trend Finder or on an account's page, and read its full script word for word in seconds, with a Copy button. It comes back in the language the creator speaks, and if nobody speaks Statly says so. On Starter and above you can also ask Claude, ChatGPT or Cursor to transcribe your videos and pull out their hooks or rewrite their scripts. YouTube Shorts and X are not transcribed.
+
+### How many videos can I transcribe?
+
+Per workspace, each day: 10 in the free preview, 20 on Creator, 50 on Starter, 200 on Scale, 500 on Agency and 1,000 on Enterprise. The app and your AI assistant share the same count, which resets every day at midnight UTC. A video someone already transcribed comes back straight away.
+
 ### Can I export the data?
 
 Yes. The Watchlist, the Trend Finder and each account's videos export to CSV, and Scale and above include the API.
@@ -136,7 +144,7 @@ A read-only REST API for your workspace: niches, tracked accounts, videos and po
 
 ### What is the Statly MCP?
 
-An MCP server at `https://mcp.trystatly.com/mcp` that lets Claude, ChatGPT or Cursor read one Statly workspace (including post thumbnails) and answer questions about it in plain English. It can't change anything.
+An MCP server at `https://mcp.trystatly.com/mcp` that lets Claude, ChatGPT or Cursor read one Statly workspace (including post thumbnails), transcribe its Instagram and TikTok videos, and answer questions about it in plain English. It can't change anything.
 
 ## Data and privacy
 

@@ -40,6 +40,7 @@ Statly is made for **content creators, social media managers, marketing teams, a
 | **Free preview** | No card: 500 videos, no account limit, tracked daily for 3 days, then pick a plan |
 | **Paid plans** | Creator €19, Starter €39, Scale €89, Agency €179 a month, or custom (Enterprise). Launch offer: 50% off the first month of a monthly plan until 31 December 2026 |
 | **Team access** | Workspaces with viewer, editor and admin roles |
+| **Transcripts** | Instagram and TikTok videos, word for word: 10 a day in the free preview, 20 Creator, 50 Starter, 200 Scale, 500 Agency, 1,000 Enterprise |
 | **API and MCP** | Read-only REST API and an MCP server for Claude, ChatGPT and Cursor (Starter and above) |
 | **Made by** | Miltiadis Themelis, Greece |
 | **Website** | [trystatly.com](https://trystatly.com) |
@@ -57,6 +58,7 @@ The web app at [app.trystatly.com](https://app.trystatly.com) is Statly's main p
 
 - **Daily tracking on four platforms.** Add public Instagram, TikTok, YouTube and X accounts. Every video and post inside your scan window is re-read once a day: views, likes, comments, shares and saves.
 - **Radar.** Spots new videos taking off in their first hours. The accounts you watch closely are checked every hour or two (every hour while a video is new), so a new video is found about 1 hour after posting on average and followed for up to 48 hours. Radar works out where each video's views are heading, from how fast that account's videos usually grow, and compares it with the account's own past videos: **Picking up** means on track for its top 25%, **Breaking out** for its top 10%. It judges every account from day one and gets more precise as the account posts more. List, grid and radar views; alerts in Telegram, Slack or Discord. Radar watches 5 accounts on Creator and in the free preview, 10 on Starter, 30 on Scale and 80 on Agency. [Learn more](https://trystatly.com/radar).
+- **Transcribe.** The full spoken script of any Instagram or TikTok video you track, word for word, in seconds, in the language it is spoken in, with a Copy button (in the Trend Finder and on an account's page). On Starter and above your AI assistant can transcribe too. Transcripts a day per workspace: 10 in the free preview, 20 on Creator, 50 on Starter, 200 on Scale, 500 on Agency and 1,000 on Enterprise.
 - **Outlier detection.** Every video is compared with its own account's average and median, so real breakouts stand out instead of just the biggest accounts.
 - **Trend Finder.** The videos growing fastest right now (compared with each account's normal day), this week's top outliers, top sounds, and filters and sorting across all your niches. [Learn more](https://trystatly.com/trend-finder).
 - **Watchlist.** Group accounts into niches (by topic, brand or client) and see each account's full table: views, likes, comments, engagement rate, growth, vs average and vs median, posting times and video lengths. [Learn more](https://trystatly.com/watchlist).
@@ -77,14 +79,14 @@ The web app at [app.trystatly.com](https://app.trystatly.com) is Statly's main p
 
 ## Pricing
 
-| Plan | Monthly | Yearly | Videos tracked at once | Seats | API and MCP |
-|---|---|---|---|---|---|
-| **Free preview** | Free for 3 days, no card | | 500 | No | No |
-| **Creator** | €19/month | €190/year | 500 | Just you | No |
-| **Starter** | €39/month | €390/year | 2,000 | 5 | Yes |
-| **Scale** | €89/month | €890/year | 5,000 | 10 | Yes |
-| **Agency** | €179/month | €1,790/year | 10,000 | Unlimited | Yes |
-| **Enterprise** | Custom | Custom | Custom | Unlimited | Yes |
+| Plan | Monthly | Yearly | Videos tracked at once | Seats | Transcripts a day | API and MCP |
+|---|---|---|---|---|---|---|
+| **Free preview** | Free for 3 days, no card | | 500 | No | 10 | No |
+| **Creator** | €19/month | €190/year | 500 | Just you | 20 | No |
+| **Starter** | €39/month | €390/year | 2,000 | 5 | 50 | Yes |
+| **Scale** | €89/month | €890/year | 5,000 | 10 | 200 | Yes |
+| **Agency** | €179/month | €1,790/year | 10,000 | Unlimited | 500 | Yes |
+| **Enterprise** | Custom | Custom | Custom | Unlimited | 1,000 | Yes |
 
 - **Launch offer:** 50% off the first month of any monthly plan started by 31 December 2026, taken off at checkout (no code). Yearly plans are not included.
 - "Videos tracked at once" means every video inside your scan window, across all the accounts you track.
@@ -121,7 +123,7 @@ Store facts (7 October 2026): version 12.5.0, category Social Networking, rated 
 Included with Scale, Agency and Enterprise from the first paid day (not on Starter or during the free preview).
 
 - **Statly API:** a read-only REST API for your workspace: niches, tracked accounts, videos and posts with outlier scores, top sounds and the Library. It reads what the daily scan already collected and never starts a scan. Keys are created in the app under Settings → API & MCP, sent as `Authorization: Bearer YOUR_KEY`. Limits: 60 calls a minute and 10,000 a day per workspace. Docs: [api.trystatly.com](https://api.trystatly.com).
-- **Statly MCP:** connect Claude, ChatGPT or Cursor at `https://mcp.trystatly.com/mcp`, sign in with Statly and press Allow. The assistant reads one workspace (including post thumbnails) and can't change anything. [Learn more](https://trystatly.com/mcp).
+- **Statly MCP:** connect Claude, ChatGPT or Cursor at `https://mcp.trystatly.com/mcp`, sign in with Statly and press Allow. The assistant reads one workspace (including post thumbnails), can transcribe its Instagram and TikTok videos, and can't change anything. [Learn more](https://trystatly.com/mcp).
 
 ```http
 GET https://api.trystatly.com/v1/workspace

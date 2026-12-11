@@ -11,6 +11,7 @@ Last updated: 11 December 2026.
 - Daily tracking of public Instagram Reels, TikTok, YouTube Shorts and X accounts, at the hour you choose
 - Scan window of the last 7, 14 or 30 days, with every video in it refreshed daily
 - Radar: new videos found about 1 hour after posting on average, checked every hour while new and followed for 48 hours; Picking up and Breaking out judged against each account's own videos; list, grid and radar views; alerts
+- Transcribe: the full script of any Instagram or TikTok video you track, in the app and through AI assistants
 - Outlier score for every video (views ÷ the account's median views)
 - Trend Finder: growing fastest right now, the week's top outliers, top sounds, filters and sorting
 - Watchlist: niches, each account's full table, growth charts, posting times and video lengths

@@ -6,6 +6,7 @@ Notable changes to Statly, newest first. The web app updates continuously; the C
 
 ### December 2026
 
+- **Transcribe** (6 Dec). The full spoken script of any Instagram or TikTok video you track, word for word, in seconds, with a Copy button, in the Trend Finder and on an account's page. On Starter and above, Claude, ChatGPT and Cursor can transcribe too. Daily transcripts per workspace: 10 in the free preview, 20 Creator, 50 Starter, 200 Scale, 500 Agency, 1,000 Enterprise.
 - **Radar checks every hour** (10 Dec). The accounts on Radar are now checked every hour or two, and every hour while one of their videos is new (it was every 2 hours).
 - **A new way to judge new videos** (10 Dec). Radar works out where a video's views are heading, from how fast that account's videos usually grow, and compares it with the account's own past videos: Picking up means on track for its top 25%, Breaking out for its top 10%. It judges every account from day one, with no learning period, and gets more precise as the account posts more. Each video shows when Radar spotted it and when it called it.
 - **Radar view and a simpler video window** (10 Dec). A third layout shows every watched video on a radar dial (further out = further ahead, around the dial = its age). Opening a video shows, on one screen, where its views are heading, a chart against a normal video of that account with a dotted line ahead, and its likes, comments, shares and saves.
