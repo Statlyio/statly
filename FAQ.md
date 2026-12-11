@@ -38,7 +38,19 @@ No. Private accounts can't be tracked; Statly says so on the account.
 
 ### How often does the data update?
 
-Once a day. Every video and post inside your scan window is re-read at the hour you choose, on Statly's servers, so the data is ready even when your computer is off. Statly is not real-time.
+Once a day. Every video and post inside your scan window is re-read at the hour you choose, on Statly's servers, so the data is ready even when your computer is off. The accounts on Radar are checked more often: every hour or two, and every hour while one of their videos is new.
+
+### What is Radar?
+
+Radar spots a new video that is taking off in its first hours, before it becomes obvious. You choose the accounts Radar watches closely (5 on Creator and in the free preview, 10 on Starter, 30 on Scale, 80 on Agency; Statly suggests about a third). They are checked every hour or two, and every hour while one of their videos is new, so a new video is found about 1 hour after posting on average and followed for up to 48 hours. It works on Instagram, TikTok, YouTube Shorts and X.
+
+### How does Radar decide a video is taking off?
+
+It works out where the video's views are heading, from how fast that account's videos usually grow at the same age, and compares that with the account's own past videos. **Picking up** means it is on track to end among the account's top 25% of videos; **Breaking out**, among its top 10%. Each video shows how many times the account's normal (median) views it is heading for. Radar judges every account from day one and gets more precise as the account posts more.
+
+### What does Radar show for each video?
+
+When it was posted, when Radar spotted it and when Radar called it, its views, where its views are heading against the account's normal, its momentum (speeding up or slowing since the last check) and whether it has more or fewer saves than usual. Open a video for a chart of its views next to a normal video of that account, with a dotted line showing where it is heading, plus its likes, comments, shares and saves. Sort by newest calls, most ahead, speeding up, most saved or most views; filter by what to show, platform and niche.
 
 ### How far back does Statly look?
 
@@ -62,7 +74,7 @@ Yes. Workspaces have viewer, editor and admin roles. Starter includes 5 seats, S
 
 ### Can I get alerts?
 
-Yes. Statly can post alerts in Slack, Discord or Telegram when a video takes off.
+Yes. Statly can post alerts in Slack, Discord or Telegram when a video takes off. Radar alerts arrive as it happens: choose Breaking out only, or Breaking out and Picking up. Alerts work in the free preview too.
 
 ### Can I download videos?
 

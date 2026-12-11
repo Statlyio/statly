@@ -4,6 +4,14 @@ Notable changes to Statly, newest first. The web app updates continuously; the C
 
 ## Web app
 
+### December 2026
+
+- **Radar checks every hour** (10 Dec). The accounts on Radar are now checked every hour or two, and every hour while one of their videos is new (it was every 2 hours).
+- **A new way to judge new videos** (10 Dec). Radar works out where a video's views are heading, from how fast that account's videos usually grow, and compares it with the account's own past videos: Picking up means on track for its top 25%, Breaking out for its top 10%. It judges every account from day one, with no learning period, and gets more precise as the account posts more. Each video shows when Radar spotted it and when it called it.
+- **Radar view and a simpler video window** (10 Dec). A third layout shows every watched video on a radar dial (further out = further ahead, around the dial = its age). Opening a video shows, on one screen, where its views are heading, a chart against a normal video of that account with a dotted line ahead, and its likes, comments, shares and saves.
+- **TikTok photo slideshows** (10 Dec). Slideshows show their number of photos, and Save photos downloads them all in one zip.
+- **X counts posts** (10 Dec). X accounts are described in posts, not videos ("about 1 post a day").
+
 ### November 2026
 
 - **Launch offer** (25 Nov). 50% off the first month of any monthly plan started by 31 December 2026, taken off at checkout with nothing to type. Yearly plans are not included.

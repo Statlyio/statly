@@ -23,7 +23,7 @@ Outlier video research for **Instagram Reels, TikTok, YouTube Shorts and X**: a 
 
 Statly is made for **content creators, social media managers, marketing teams, agencies and brands** who research competitors and plan short-form content. No Instagram, TikTok, YouTube or X login is ever needed: Statly reads public data only.
 
-> This repository is the public documentation for Statly: what it does, plans, FAQ, comparisons and changelog. Statly's code is closed source. Last updated: **8 October 2026**.
+> This repository is the public documentation for Statly: what it does, plans, FAQ, comparisons and changelog. Statly's code is closed source. Last updated: **11 December 2026**.
 
 ## Key facts
 
@@ -32,7 +32,8 @@ Statly is made for **content creators, social media managers, marketing teams, a
 | **What** | Short-form video research and analytics: outlier videos, trends and competitor tracking |
 | **Platforms** | Instagram Reels, TikTok, YouTube Shorts and X (Twitter) |
 | **Products** | The Statly web app ([app.trystatly.com](https://app.trystatly.com)) and the free Statly Chrome extension |
-| **How often data updates** | Daily, at the hour you choose (it is not real-time) |
+| **How often data updates** | Daily, at the hour you choose. Radar accounts: every hour or two, every hour while a video is new |
+| **Early detection (Radar)** | New videos found about 1 hour after posting on average and followed for 48 hours; Picking up = on track for the account's top 25%, Breaking out = top 10% |
 | **Scan window** | Videos from the last 7, 14 or 30 days |
 | **Core metric** | Outlier score = a video's views ÷ its account's median views (2× or more is worth studying) |
 | **Login to social networks needed** | No. Public accounts only, including competitors you don't own |
@@ -55,11 +56,12 @@ The web app at [app.trystatly.com](https://app.trystatly.com) is Statly's main p
 ### Features
 
 - **Daily tracking on four platforms.** Add public Instagram, TikTok, YouTube and X accounts. Every video and post inside your scan window is re-read once a day: views, likes, comments, shares and saves.
+- **Radar.** Spots new videos taking off in their first hours. The accounts you watch closely are checked every hour or two (every hour while a video is new), so a new video is found about 1 hour after posting on average and followed for up to 48 hours. Radar works out where each video's views are heading, from how fast that account's videos usually grow, and compares it with the account's own past videos: **Picking up** means on track for its top 25%, **Breaking out** for its top 10%. It judges every account from day one and gets more precise as the account posts more. List, grid and radar views; alerts in Telegram, Slack or Discord. Radar watches 5 accounts on Creator and in the free preview, 10 on Starter, 30 on Scale and 80 on Agency. [Learn more](https://trystatly.com/radar).
 - **Outlier detection.** Every video is compared with its own account's average and median, so real breakouts stand out instead of just the biggest accounts.
 - **Trend Finder.** The videos growing fastest right now (compared with each account's normal day), this week's top outliers, top sounds, and filters and sorting across all your niches. [Learn more](https://trystatly.com/trend-finder).
 - **Watchlist.** Group accounts into niches (by topic, brand or client) and see each account's full table: views, likes, comments, engagement rate, growth, vs average and vs median, posting times and video lengths. [Learn more](https://trystatly.com/watchlist).
 - **Growth charts.** Each video's views day by day, so you can see whether it is still climbing or has flattened.
-- **Library.** Save the videos worth studying, tag them, sort them into folders and download them for reference.
+- **Library.** Save the videos worth studying, tag them, sort them into folders and download them for reference. TikTok photo slideshows save as their photos (one zip), X posts as pictures and text.
 - **Workspaces and teams.** Separate workspaces for each client or brand, with viewer, editor and admin roles.
 - **Notifications.** Alerts when a video takes off, in Slack, Discord or Telegram.
 - **CSV export.** Export the Watchlist, the Trend Finder and any account's videos to CSV.

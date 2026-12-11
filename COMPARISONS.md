@@ -36,7 +36,7 @@ Full, up-to-date write-ups live on the Statly website: [all comparisons](https:/
 
 - **You need analytics for your own accounts' private data** (reach, demographics, DMs): Statly reads public data only, by design.
 - **You need Facebook, Snapchat, LinkedIn or Pinterest:** Statly covers Instagram, TikTok, YouTube and X.
-- **You need refreshes more often than daily:** Statly updates once a day.
+- **You need every account refreshed more often than daily:** Statly re-reads every account once a day; only the accounts on Radar are checked every hour or two.
 - **You want AI to write the scripts for you:** Statly gives you the data and leaves the creative decisions to you.
 
 Spotted something out of date? Email [info@trystatly.com](mailto:info@trystatly.com).
